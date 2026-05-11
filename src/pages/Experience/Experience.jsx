@@ -57,7 +57,7 @@ const ExperienceSection = () => {
       icon: Network,
       title: "Full Stack Developer",
       company: "Leaport, Navi Mumbai",
-      period: "2025 - present",
+      period: "Dec 2025 - present",
       description:
         "Develops the software and cloud infrastructure powering our mobile app and operational intelligence.",
     },
