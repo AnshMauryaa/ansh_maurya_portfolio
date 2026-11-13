@@ -56,10 +56,10 @@ const ExperienceSection = () => {
     {
       icon: Network,
       title: "Full Stack Developer",
-      company: "Leaport, Navi Mumbai",
+      company: "Leaport Tech LLP, Navi Mumbai, India",
       period: "Dec 2025 - present",
       description:
-        "Develops the software and cloud infrastructure powering our mobile app and operational intelligence.",
+        "Architects and builds the complete software ecosystem powering PowerNap eV, from mobile apps and web platform to cloud infrasturcture and intelligent charger operations.",
     },
   ];
 

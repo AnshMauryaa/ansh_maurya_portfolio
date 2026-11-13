@@ -42,16 +42,16 @@ const GridBackground = () => {
 
 export default function Hero() {
   const words = [
-    "UI/UX Enthusiast",
-    "Full Stack Developer",
-    "Learning MARN Stack",
-    "Linux & GitHub for DevOps Enthusiast",
+    "Experienced in Android & iOS Development",
+    "Full Stack Software Developer",
+    "Experience in MARN Stack",
+    "Experienced in Data Analysis & Visualization",
   ];
 
   const [code] = useState(`
 const profile = {
     name: 'Ansh Maurya',
-    title: 'Full-Stack Developer | Problem Solver',
+    title: 'Full-Stack Software Developer',
     skills: [
         'Flutter', 'Dart', 'Supabase', 'Firebase',
         'MySQL', 'JavaScript', 'GraphQL', 'Python', 'Data Analyst', 'MongoDB',
@@ -66,7 +66,7 @@ const profile = {
             this.hardWorker &&
             this.problemSolver &&
             this.skills.length >= 5 &&
-            this.yearsOfExperience <= 1
+            this.yearsOfExperience > 1
         );
     }
 };
@@ -211,7 +211,7 @@ const profile = {
               {/* Description */}
               <div className="relative mb-8 sm:mb-12 max-w-xl">
                 <p className="text-base sm:text-xl text-gray-300/90 leading-relaxed">
-                  Full Stack Developer ⚡ | Flutter & Supabase Specialist 🔧 | Building scalable EV charging solutions and crafting modern, real-time applications for the future of smart mobility 🚗⚡💻
+                  Full Stack Software Developer ⚡ | Flutter & Supabase Specialist 🔧 | Building scalable EV charging solutions and crafting modern, real-time applications for the future of smart mobility 🚗⚡💻
                 </p>
               </div>
 

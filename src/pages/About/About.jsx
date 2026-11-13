@@ -6,7 +6,7 @@ export default function About() {
       <section id="about" className="py-16 md:py-32  text-white bg-[#04081A]">
         <div className="mx-auto max-w-5xl space-y-8 px-6 md:space-y-16">
           <h2 className="relative z-10 max-w-xl text-4xl font-medium lg:text-5xl text-white">
-            Full Stack Developer
+            Full Stack Software Developer
           </h2>
           <div className="grid gap-6 sm:grid-cols-2 md:gap-12 lg:gap-24">
             <div className="relative mb-6 sm:mb-0">
@@ -23,7 +23,7 @@ export default function About() {
 
             <div className="relative space-y-4">
               <p className="text-white">
-                I’m Ansh Maurya, a Full Stack Developer specializing in building scalable and performance-oriented
+                I’m Ansh Maurya, a Full Stack Software Developer specializing in building scalable and performance-oriented
                 applications using Flutter (Dart) for cross-platform development and Supabase as a modern backend solution.
                 Currently, I am developing an EV charging application designed to deliver a seamless experience for users by
                 enabling real-time station discovery, booking management, secure authentication, and live data synchronization.
@@ -43,16 +43,16 @@ export default function About() {
               <div className="pt-6">
                 <blockquote className="border-l-4 border-gray-300 pl-4">
                   <p className="text-white">
-                    I’m a continuous learner and innovation-driven Full Stack Developer focused on building scalable, real-world solutions using Flutter, Dart, and Supabase. Currently working on an EV charging application, I aim to contribute to the evolving smart mobility ecosystem by creating reliable, user-centric, and future-ready applications that align with modern technological standards and sustainable innovation.
+                    I’m a continuous learner and innovation-driven Full Stack Software Developer focused on building scalable, real-world solutions using Flutter, Dart, and Supabase. Currently working on an EV charging application, I aim to contribute to the evolving smart mobility ecosystem by creating reliable, user-centric, and future-ready applications that align with modern technological standards and sustainable innovation.
                   </p>
 
                   <div className="mt-6 space-y-3">
                     <cite className="block font-medium text-white">
-                      Ansh Maurya | Full Stack Developer
+                      Ansh Maurya | Full Stack Software Developer
                     </cite>
                     <div className="flex items-center gap-2">
                       
-                      <span className="text-white">Leaport, Navi Mumbai</span>
+                      <span className="text-white">Leaport Tech LLP, Navi Mumbai, India</span>
                     </div>
                   </div>
                 </blockquote>

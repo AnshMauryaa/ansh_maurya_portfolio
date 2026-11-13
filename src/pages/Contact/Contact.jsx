@@ -111,8 +111,12 @@ export default function Contact() {
                     <Mail className="w-6 h-6 text-purple-400" />
                   </div>
                   <div>
-                    <h3 className="font-semibold">Email</h3>
+                    <h3 className="font-semibold">Personal Email</h3>
                     <p className="text-gray-400">anshmaurya3210@gmail.com</p>
+                  </div>
+                  <div>
+                    <h3 className="font-semibold">Work Email</h3>
+                    <p className="text-gray-400">ansh@leaport.com</p>
                   </div>
                 </div>
 
@@ -122,7 +126,7 @@ export default function Contact() {
                   </div>
                   <div>
                     <h3 className="font-semibold">Location</h3>
-                    <p className="text-gray-400">Kanpur, Uttar Pradesh</p>
+                    <p className="text-gray-400">Kanpur, Uttar Pradesh, India</p>
                   </div>
                 </div>
               </div>
