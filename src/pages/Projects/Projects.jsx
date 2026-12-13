@@ -8,7 +8,7 @@ const projects = [
   title: "Company Project - PowerNap eV app",
   description:
     "PowerNap eV is a mobile application designed to help electric vehicle users access fast AC charging for their EVs quickly and conveniently. The app connects users with compatible charging devices and allows them to configure and control the charger directly from their smartphone. Through the app, users can set up the charger, connect it to Wi-Fi via BLE, and start charging their EV efficiently. The system simplifies the charging process by enabling device connectivity, monitoring, and control in one place, making EV charging faster, smarter, and easier.",
-  link: "https://ikootvulbmqkaiuhdpax.supabase.co/storage/v1/object/public/PowerNap%20SVG%20logo/WebsiteAppPage.png",
+  link: "https://ikootvulbmqkaiuhdpax.supabase.co/storage/v1/object/public/PowerNap%20SVG%20logo/Website_App_Page.jpg",
   color: "#5196fd",
   githubLink: "",
   liveLink: "https://powernapev.com/app",
