@@ -60,7 +60,7 @@ const profile = {
     hardWorker: true,
     quickLearner: true,
     problemSolver: true,
-    yearsOfExperience: 1, 
+    yearsOfExperience: 1+, 
     hireable: function() {
         return (
             this.hardWorker &&
